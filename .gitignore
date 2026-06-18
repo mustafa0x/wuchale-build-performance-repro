@@ -1,0 +1,4 @@
+node_modules/
+dist/
+src/locales/.wuchale/
+.DS_Store

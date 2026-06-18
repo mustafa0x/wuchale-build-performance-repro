@@ -1,0 +1,22 @@
+{
+  "name": "repro-wuchale-app",
+  "version": "1.0.0",
+  "devDependencies": {
+    "@sveltejs/vite-plugin-svelte": "7.0.0",
+    "@wuchale/svelte": "0.20.0",
+    "svelte": "5.55.4",
+    "vite": "8.0.10",
+    "wuchale": "0.24.1"
+  },
+  "scripts": {
+    "build": "SKIP_SENTRY=1 vite build",
+    "good": "pnpm add -D wuchale@0.23.3 @wuchale/svelte@0.19.4 && pnpm build",
+    "bad": "pnpm add -D wuchale@0.24.1 @wuchale/svelte@0.20.0 && timeout 10s pnpm build"
+  },
+  "browserslist": [
+    "> 0.25%",
+    "not dead",
+    "Safari >= 15"
+  ],
+  "type": "module"
+}
